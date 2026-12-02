@@ -15,7 +15,6 @@ I’m a CSE student at Ahsanullah University of Science and Technology, passiona
 
 5. [Dispatch BD - A modern news and media web application built with Next.js](https://github.com/raiyan-noob/Dispatch-BD)
 
-6. [Debugging AUST - A 2D platformer game built with C++ and iGraphics library](https://github.com/raiyan-noob/2D-Platformer-Game)
 
 ## Currently Learning:
 
