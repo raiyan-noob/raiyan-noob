@@ -7,13 +7,15 @@ I’m a CSE student at Ahsanullah University of Science and Technology, passiona
 
 1. [ShareHope - A MERN-based donation and Zakat platform connecting donors with people and communities in need](https://github.com/azmaeenmahtab/ShareHope)
 
-2. [MindEase - A Flutter-based mental wellness app designed to help users manage emotions through personalized activities, breathing exercises, and curated content.](https://github.com/raiyan-noob/MindEase)
+2. [HarborCFO – An AI-powered financial management platform that helps businesses manage transactions, monitor cash flow, and streamline financial operations through intelligent automation.](https://github.com/azmaeenmahtab/Shenzen-Fintechathon)
 
-3. [Castle Design - A React-based portfolio website of an interior design company](https://github.com/raiyan-noob/Castle-design)
+3. [MindEase - A Flutter-based mental wellness app designed to help users manage emotions through personalized activities, breathing exercises, and curated content.](https://github.com/raiyan-noob/MindEase)
 
-4. [Dispatch BD - A modern news and media web application built with Next.js](https://github.com/raiyan-noob/Dispatch-BD)
+4. [Castle Design - A React-based portfolio website of an interior design company](https://github.com/raiyan-noob/Castle-design)
 
-5. [Debugging AUST - A 2D platformer game built with C++ and iGraphics library](https://github.com/raiyan-noob/2D-Platformer-Game)
+5. [Dispatch BD - A modern news and media web application built with Next.js](https://github.com/raiyan-noob/Dispatch-BD)
+
+6. [Debugging AUST - A 2D platformer game built with C++ and iGraphics library](https://github.com/raiyan-noob/2D-Platformer-Game)
 
 ## Currently Learning:
 
